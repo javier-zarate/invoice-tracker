@@ -1,0 +1,15 @@
+{
+  "compilerOption": {
+    "target": "ES2023", // Which js version to output
+    "lib": ["ES2023"], // which built-in APIs exist (no DOM yet)
+    "module": "Preserve", //leave import/export as written
+    "moduleResolution": "bundler", // resolve imports like Vite and tsx do (.js extensions needed)
+    "strict": true, // turn on all the strick checks. Never turn this off.
+    "noUncheckedIndexedAccess": true, // arr[0] might be undefined, so TS makes you handle it
+    "verbatimModuleSyntax": true, // forces `import type` for types-only imports
+    "isolatedModules": true, // ever file must compile on its own (needed by Vite and esbuild)
+    "noEmit": true, // tsc only type-checks. Other tools do the building.
+    "skipLibCheck": true, // don't type-check node_modules
+    "resolveJsonModule": true
+  }
+}
